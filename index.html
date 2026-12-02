@@ -53,13 +53,13 @@
     <section class="hero" aria-labelledby="page-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="label label--accent">AI safety · Reliability · Deployment</p>
+          <p class="label label--accent">AI safety · Machine learning · Building</p>
           <h1 id="page-title" class="hero-title">Building AI systems <span class="hero-title-line">we can trust.</span></h1>
           <p class="hero-lead">
             I study how AI systems lose reliability when the world around them
-            changes. The goal is to catch that decline early enough to raise a
-            warning, report uncertainty honestly, and fail safely instead of
-            silently.
+            changes, and I build the methods that catch it early: monitors that
+            warn before a model fails, audits that work without labels, and
+            evaluations that hold up across languages.
           </p>
           <div class="button-row hero-actions">
             <a class="button button--primary" href="research.html">Research agenda</a>
@@ -159,7 +159,10 @@
             <p>How model behavior changes under distribution shift and compression, and whether uncertainty and calibration still mean what they claim.</p>
           </li>
           <li class="area">
-            <div class="area-meta"><span class="label label--accent">02</span></div>
+            <div class="area-meta">
+              <span class="label label--accent">02</span>
+              <span class="tag tag--focus">Current focus</span>
+            </div>
             <h3><a class="area-link" href="research.html#verification">Verification &amp; Formal Methods</a></h3>
             <p>Specifications, invariants, and evidence that can be checked before deployment rather than inferred after failure.</p>
           </li>
@@ -265,16 +268,16 @@
           </p>
           <ul class="evidence-list">
             <li>
+              <span class="label">Open code</span>
+              <p>The <a class="inline-link" href="https://github.com/mikeasieduasare/Warning_Lead_Time" target="_blank" rel="noopener noreferrer">Warning Lead Time experiments</a> on GitHub and the <a class="inline-link" href="https://huggingface.co/BioinstLab/bnet-ot-fusion" target="_blank" rel="noopener noreferrer">optimal-transport fusion code</a> on Hugging Face, released so others can rerun the results.</p>
+            </li>
+            <li>
               <span class="label">Open evaluation</span>
-              <p>The G-MASS probe set, released publicly so others can test cross-lingual safety behavior in medical assistants.</p>
+              <p>G-MASS: 300 expert-vetted clinical probes in Twi and Ghanaian English, <a class="inline-link" href="https://huggingface.co/datasets/BioinstLab/GMASS-probe-set-v1.0" target="_blank" rel="noopener noreferrer">public on Hugging Face</a>.</p>
             </li>
             <li>
               <span class="label">Models sized for deployment</span>
               <p>Contributed to a 0.312&nbsp;MB fall detector that runs on-device in 7.07&nbsp;ms per sample; co-developed a 3.33&nbsp;MB lung CT classifier that needs no specialized hardware.</p>
-            </li>
-            <li>
-              <span class="label">Learning infrastructure</span>
-              <p>Co-founded TPL Innovations (2022–2025), a student initiative that ran STEM workshops and peer learning for 100+ students at KNUST.</p>
             </li>
           </ul>
         </div>
@@ -352,19 +355,21 @@
         </div>
 
         <div class="split">
-          <p class="statement">From biomedical engineering to technical AI safety.</p>
+          <p class="statement">Researcher-builder working on reliable machine learning.</p>
           <div class="prose">
             <p>
               I am a Graduate Research Fellow at the Biomedical Technologies Lab,
-              Kwame Nkrumah University of Science and Technology (KNUST), where I
-              also completed a BSc in Biomedical Engineering with First-Class Honours.
+              Kwame Nkrumah University of Science and Technology (KNUST). My degree
+              is in biomedical engineering, but my work is computational and
+              grounded in theory: I develop methods for monitoring, auditing, and
+              evaluating learned systems, and I build them into code that others
+              can run and test.
             </p>
             <p>
-              My early work was in medical machine learning: combining data
-              sources for breast cancer diagnosis, and building compact models for
-              lung CT and fall detection. One question kept coming back in that
-              work. What happens when a deployed model meets conditions it was not
-              built for? That question is now the center of my research.
+              It began in medical machine learning, where models face missing data
+              and shifting conditions every day. One question kept coming back:
+              what happens when a deployed model meets conditions it was not built
+              for? That question is now the center of my research.
             </p>
             <p class="split-link">
               <a class="text-link" href="about.html">More about me <span class="arrow" aria-hidden="true">→</span></a>
