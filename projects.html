@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Michael Asiedu Asare</title>
-  <meta name="description" content="Research and engineering projects by Michael Asiedu Asare, including early warning of clinical AI failure under distribution shift, reliability under model compression, and G-MASS.">
+  <meta name="description" content="Research and engineering projects by Michael Asiedu Asare, including Warning Lead Time for medical imaging AI under distribution shift, silent coverage loss in compressed classifiers, and G-MASS.">
   <link rel="canonical" href="https://mikeasieduasare.github.io/projects.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Michael Asiedu Asare">
   <meta property="og:title" content="Projects | Michael Asiedu Asare">
-  <meta property="og:description" content="Research and engineering projects by Michael Asiedu Asare, including early warning of clinical AI failure under distribution shift, reliability under model compression, and G-MASS.">
+  <meta property="og:description" content="Research and engineering projects by Michael Asiedu Asare, including Warning Lead Time for medical imaging AI under distribution shift, silent coverage loss in compressed classifiers, and G-MASS.">
   <meta property="og:url" content="https://mikeasieduasare.github.io/projects.html">
   <meta name="color-scheme" content="light dark">
   <script>(function(d){d.classList.add("js");var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}d.setAttribute("data-theme",t)})(document.documentElement);</script>
@@ -26,6 +26,7 @@
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Michael Asiedu Asare</a>
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <ul class="nav-list">
+          <li class="nav-home"><a href="index.html">Home</a></li>
           <li><a href="research.html">Research</a></li>
           <li><a href="projects.html" aria-current="page">Projects</a></li>
           <li><a href="publications.html">Publications</a></li>
@@ -76,7 +77,7 @@
               <span class="label">Lead researcher</span>
             </div>
             <article class="work-body" aria-labelledby="early-warning-title">
-              <h3 id="early-warning-title">Early Warning of Clinical AI Failure Under Distribution Shift</h3>
+              <h3 id="early-warning-title">Warning Lead Time for Medical Imaging AI Under Controlled Distribution Shift</h3>
               <dl class="facts">
                 <div>
                   <dt class="label">Problem</dt>
@@ -98,18 +99,17 @@
                 <div>
                   <dt class="label">Result</dt>
                   <dd>
-                    Robustness depended on the type of shift, not just the
-                    architecture: 1 of 18 runs failed under FDA, compared with 18 of
-                    18 under linear blending. In radiography, the ranking of
-                    architectures flipped between the two shift types. ViT-B/16 was
-                    the least robust under FDA and the most robust under linear
-                    blending. The critical-slowing-down signal (lag-1
-                    autocorrelation) rose before only 10 of 19 failures (53%,
-                    p&nbsp;=&nbsp;1.00), no better than chance.
+                    <ul>
+                      <li>Detection delay, the standard measure, credited alarms in all 17 runs with no observed failure. Warning Lead Time credits only warnings that come before failure.</li>
+                      <li>Label-free warning was achievable: a CUSUM on representation detectors warned before 13 of 19 failures, though it alarmed on about half of unshifted streams.</li>
+                      <li>Critical slowing down did not provide reliable warning. Lag-1 autocorrelation rose before 10 of 19 failures (53%, p&nbsp;=&nbsp;1.00), not detectably different from chance, and requiring it as corroboration did not improve warning.</li>
+                      <li>What decided whether a monitor warned of failure was the band of shift its threshold was calibrated to tolerate. In simulated routing, an interceptor sent 91% of post-failure misclassifications to review against a 90% target, while routing about half of all predictions.</li>
+                      <li>Robustness depended on the type of shift: 1 of 18 runs failed under FDA versus 18 of 18 under linear blending. In radiography, ViT-B/16 was the least robust under FDA and the most robust under linear blending.</li>
+                    </ul>
                   </dd>
                 </div>
               </dl>
-              <p class="status"><span class="status-dot" aria-hidden="true"></span><span>Under review at <cite>Artificial Intelligence in Medicine</cite> · Presented at BioMedEng UK, September 2026</span></p>
+              <p class="status"><span class="status-dot" aria-hidden="true"></span><span>Revised manuscript under review, <cite>Results in Engineering</cite> · Presented at BioMedEng UK, September 2026</span></p>
               <p><a class="text-link" href="https://github.com/mikeasieduasare/Warning_Lead_Time" target="_blank" rel="noopener noreferrer">Code on GitHub <span class="arrow" aria-hidden="true">↗</span></a></p>
             </article>
           </li>
@@ -117,30 +117,39 @@
           <li class="work" id="compression">
             <div class="work-meta">
               <span class="label label--accent">Compression</span>
-              <span class="label">Jul–Sep 2026</span>
+              <span class="label">Aug–Dec 2026</span>
+              <span class="label">Lead researcher</span>
             </div>
             <article class="work-body" aria-labelledby="compression-title">
-              <h3 id="compression-title">Model Reliability Under Compression: A Case Study of Mpox</h3>
+              <h3 id="compression-title">Silent Coverage Loss in Compressed Neural Classifiers</h3>
               <dl class="facts">
                 <div>
                   <dt class="label">Problem</dt>
-                  <dd>Compression is usually judged by the accuracy it preserves. Does a compressed model remain reliable, not just accurate?</dd>
+                  <dd>Compression is usually judged by the accuracy it preserves. Can a compressed model pass an accuracy check while losing the per-class reliability guarantees that matter for rare classes?</dd>
                 </div>
                 <div>
                   <dt class="label">Method</dt>
                   <dd>
-                    Quantization and pruning in a case study on mpox, with
-                    computational complexity testing and analysis of the
-                    predictive distribution, calibration, abstention behavior, and
-                    conformal prediction before and after compression.
+                    Per-channel 8-bit quantization of 33 MobileNetV2 skin-lesion
+                    classifiers (HAM10000), measuring per-class conformal coverage
+                    before and after compression. A label-free audit uses the
+                    uncompressed model’s probabilities as soft labels, so coverage
+                    can be checked without rare-class labels; its inversion,
+                    adapt-and-hold, is used to mitigate the loss.
                   </dd>
                 </div>
                 <div>
                   <dt class="label">Result</dt>
-                  <dd>Findings will be summarized here once the manuscript completes review.</dd>
+                  <dd>
+                    <ul>
+                      <li>Quantization reduced coverage of actinic keratosis and basal cell carcinoma in all 33 classifiers. Among the ten that passed a one-point accuracy gate, the two classes’ combined coverage fell by a median of 13.8 percentage points.</li>
+                      <li>The label-free audit detected three-point coverage losses with AUC 0.98 (210 class-model pairs, 30 models, 1,995 test images).</li>
+                      <li>Adapt-and-hold moved held-out models’ group coverage change from −20.3 to +0.9 points.</li>
+                    </ul>
+                  </dd>
                 </div>
               </dl>
-              <p class="status"><span class="status-dot" aria-hidden="true"></span><span>Manuscript under review</span></p>
+              <p class="status"><span class="status-dot status-dot--open" aria-hidden="true"></span><span>In preparation · Submission expected December 2026</span></p>
             </article>
           </li>
 
@@ -226,6 +235,7 @@
               </dl>
               <p class="status"><span class="status-dot status-dot--done" aria-hidden="true"></span><span>Published · <cite>Cancer Informatics</cite>, 2026 · First author</span></p>
               <p><a class="text-link" href="https://doi.org/10.1177/11769351261420789" target="_blank" rel="noopener noreferrer">doi:10.1177/11769351261420789 <span class="arrow" aria-hidden="true">↗</span></a></p>
+              <p><a class="text-link" href="https://huggingface.co/BioinstLab/bnet-ot-fusion" target="_blank" rel="noopener noreferrer">Code on Hugging Face <span class="arrow" aria-hidden="true">↗</span></a></p>
             </article>
           </li>
 
@@ -233,7 +243,7 @@
             <div class="work-meta">
               <span class="label label--accent">Medical imaging</span>
               <span class="label">Jun–Nov 2025</span>
-              <span class="label">Researcher</span>
+              <span class="label">Co-lead</span>
             </div>
             <article class="work-body" aria-labelledby="lung-ct-title">
               <h3 id="lung-ct-title">Lightweight Bi-LSTM–TCN for Lung Cancer Diagnosis</h3>
@@ -265,7 +275,7 @@
             <div class="work-meta">
               <span class="label label--accent">Wearable sensing</span>
               <span class="label">Jan–Mar 2025</span>
-              <span class="label">Researcher</span>
+              <span class="label">Co-lead</span>
             </div>
             <article class="work-body" aria-labelledby="litefallnet-title">
               <h3 id="litefallnet-title">LiteFallNet: Real-Time Fall Detection</h3>

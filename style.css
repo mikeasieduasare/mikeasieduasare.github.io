@@ -987,6 +987,16 @@ dd {
   color: var(--muted);
 }
 
+.facts dd ul {
+  margin: 0;
+  padding-left: 1.1em;
+  list-style-type: disc;
+}
+
+.facts dd li + li {
+  margin-top: 6px;
+}
+
 /* ---- Counts / key-value strip ---- */
 
 .counts {
