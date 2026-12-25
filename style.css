@@ -777,6 +777,12 @@ dd {
   color: var(--accent);
 }
 
+/* Active: accent outline without the focus fill. */
+.tag--active {
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
+}
+
 /* ---- Status line: hollow = in progress / under review, solid = complete ---- */
 
 .status {
