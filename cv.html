@@ -93,7 +93,7 @@
             <ul>
               <li>Thesis: Sinkhorn-based Optimal Transport Framework for Breast Cancer Diagnosis (Grade A)</li>
               <li>Coursework: Multivariable Calculus, Differential Equations, Probability &amp; Statistics, Numerical Methods, Signals &amp; Systems</li>
-              <li>Training: Cohere Labs Open Science Community ML Summer School (2026); Google Virtual Africa Algorithms Workshop (2026)</li>
+              <li>Training: Cohere Labs Open Science Community ML Summer School (2026); Google Virtual Africa Algorithms Workshop (2026); Kaggle 5-Day AI Agents Intensive Course with Google (2025)</li>
             </ul>
           </article>
         </div>
@@ -116,6 +116,7 @@
           <h3 class="cv-subheading">In preparation</h3>
           <ol class="cv-refs">
             <li>Asiedu Asare M, Acquah I. Accurate but Under-Covered: Label-Free Detection and Mitigation of Silent Coverage Loss in Compressed Neural Classifiers. Submission expected December 2026.</li>
+            <li>Asiedu Asare M, Acquah I. Label-Efficient Auditing of Conformal Coverage Under Model Compression. Submission expected January 2027.</li>
           </ol>
         </div>
       </section>
@@ -139,6 +140,7 @@
             <p class="cv-org">Lead</p>
             <ul>
               <li>Showed that compression can pass an accuracy check while breaking per-class conformal reliability: per-channel 8-bit quantization reduced coverage of actinic keratosis and basal cell carcinoma in all 33 MobileNetV2 skin-lesion classifiers (HAM10000, archived environment); among the ten that passed a one-point accuracy gate, the two classes’ combined coverage fell by a median of 13.8 percentage points.</li>
+              <li>Made per-class coverage auditable without rare-class labels: an audit detects three-point losses (210 class-model pairs, 30 models, 1,995 test images); its inversion, adapt-and-hold, moved held-out models’ group coverage change from −20.3 to +0.9 points.</li>
             </ul>
           </article>
 
@@ -151,7 +153,7 @@
             <ul>
               <li>Introduced Warning Lead Time, how far before a model’s own failure a monitor warns, so monitors are judged on preventing failure, not noticing shift; 36 runs (2 shift mechanisms × 2 domains × 3 architectures × 3 seeds; 19 failures).</li>
               <li>Showed that detection delay, the standard measure, misranks monitors: it credited a CUSUM’s alarms in all 17 runs that never failed. Showed that label-free warning is achievable (representation detectors with CUSUM warned before 13 of 19 failures); a critical-slowing-down precursor was not detectably different from chance (10/19, p&nbsp;=&nbsp;1.00).</li>
-              <li>Identified the tolerated shift band as the calibration parameter that decides whether a monitor warns of failure or only of shift, and that caps lead time at the distance from the band’s edge to the failure point. In simulation, a gate that sends every prediction to human review once the monitor alarms, with its band chosen on the other 35 trajectories, routed 91% of post-failure errors to review (target 90%) while routing about half of all predictions.</li>
+              <li>Identified the tolerated shift band as the calibration parameter that decides whether a monitor warns of failure or only of shift, and caps lead time. In simulation, a human-review gate with its band chosen on the other 35 trajectories routed 91% of post-failure errors to review (target 90%) while routing about half of all predictions.</li>
               <li>Revised manuscript under review, <cite>Results in Engineering</cite>.</li>
             </ul>
           </article>
@@ -175,7 +177,7 @@
             </div>
             <p class="cv-org">Co-Lead</p>
             <ul>
-              <li>Showed that a 279K-parameter (3.33&nbsp;MB) classifier reaches 98.06% accuracy (99.88% one-vs-rest AUC) on three-class CT slices; LIME/SHAP for every error; reported that missing patient IDs prevented a patient-level split.</li>
+              <li>Showed that a 279K-parameter (3.33&nbsp;MB) classifier reaches 98.06% accuracy (99.88% one-vs-rest AUC) on three-class CT slices and reported that missing patient IDs prevented a patient-level split.</li>
             </ul>
           </article>
 
@@ -219,14 +221,11 @@
       </section>
 
       <section class="cv-section" aria-labelledby="cv-presentations">
-        <h2 class="cv-heading" id="cv-presentations">Research presentations</h2>
+        <h2 class="cv-heading" id="cv-presentations">Selected research presentations</h2>
         <div class="cv-body">
           <ol class="cv-refs">
             <li>Asiedu Asare M, Acquah I. Warning Lead Time for Medical Imaging AI Under Controlled Distribution Shift. BioMedEng UK, September 2026.</li>
             <li>Asiedu Asare M, Biney JA, Ahenkora AB. Enhanced Mammography Analysis with Personalized Risk Assessment using Explainable Deep Learning. Oral and poster presentation, KNUST Technology Week, July 2024.</li>
-            <li>Asiedu Asare M, Biney JA, Ahenkora AB. Optimizing Early Breast Cancer Detection: The Role of AI in Medical Imaging and Analysis. Oral presentation, KNUST BME Symposium, May 2024.</li>
-            <li>Asiedu Asare M, Musah T. Geospatial Visualization and Analysis of Population Census for Targeted Intervention of Adolescent Pregnancy. Oral presentation, Ghana Statistics Week, October 2023.</li>
-            <li>Asiedu Asare M. Design of a Malaria Surveillance System to Enhance Malaria Elimination in Urban Ghana. Oral presentation, Engineering in Society Week, KNUST, March 2022.</li>
           </ol>
         </div>
       </section>
@@ -236,10 +235,10 @@
         <div class="cv-body">
           <ul class="cv-rows">
             <li><span><strong>Reviewer</strong>, <cite>Biomedical Signal Processing and Control</cite> (Elsevier)</span><span class="cv-date">2026</span></li>
-            <li><span><strong>Stakeholder Contributor</strong>, UNGIS Task Force on Strengthening Financial Mechanisms for Digital Development. Best-practice input to its stakeholder consultation; the task force (UNGA A/RES/80/173) reports to the UN CSTD in 2027</span><span class="cv-date">2026</span></li>
+            <li><span><strong>Stakeholder Contributor</strong>, UNGIS Task Force on Strengthening Financial Mechanisms for Digital Development</span><span class="cv-date">2026</span></li>
             <li><span><strong>Teaching Assistant</strong>, Dept. of Computer Engineering &amp; Biomedical Technologies Lab, KNUST. Taught AI for Healthcare, ML Foundations, and Responsible AI to 80+ students; led system-design and writing workshops</span><span class="cv-date">2024–2025</span></li>
             <li><span><strong>Lead Drafter</strong>, Ghana Society of Biomedical Engineers Student Chapters Charter (5 universities)</span><span class="cv-date">2024–2025</span></li>
-            <li><span><strong>Co-founder &amp; Coordinator</strong>, TPL Innovations. Student STEM initiative delivering workshops and peer-learning sessions to 100+ KNUST students</span><span class="cv-date">2022–2025</span></li>
+            <li><span><strong>Co-founder &amp; Coordinator</strong>, TPL Innovations (peer-learning initiative; 100+ KNUST students)</span><span class="cv-date">2022–2025</span></li>
             <li><span><strong>General Secretary</strong>, BME Students’ Society (200+); <strong>Academic Affairs Vice Chair</strong>, Engineering Senate (1,000+)</span><span class="cv-date">2023–2024</span></li>
           </ul>
         </div>
@@ -259,7 +258,7 @@
             </div>
             <div>
               <dt class="label">Methods</dt>
-              <dd>Conformal prediction · CUSUM change detection · Entropic optimal transport · LLM safety evaluation · LIME/SHAP</dd>
+              <dd>Conformal prediction · CUSUM change detection · Entropic optimal transport · LLM safety evaluation</dd>
             </div>
             <div>
               <dt class="label">Statistics</dt>
