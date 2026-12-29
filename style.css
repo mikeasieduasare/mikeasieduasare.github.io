@@ -1225,6 +1225,30 @@ dd {
   margin-bottom: var(--space-4);
 }
 
+/* Name and affiliation, between the label and the headline. */
+.hero-byline {
+  display: grid;
+  gap: 4px;
+  max-width: 54ch;
+  margin-bottom: var(--space-4);
+}
+
+.hero-affiliation abbr {
+  text-decoration: none;
+}
+
+.hero-name {
+  font-size: var(--fs-lead);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.hero-affiliation {
+  color: var(--muted);
+  font-size: var(--fs-small);
+  line-height: 1.5;
+}
+
 /* Sized by its own column (cqi) so "we can trust." never orphans a word. */
 .hero-title {
   font-size: min(var(--fs-hero), 15.5cqi);
